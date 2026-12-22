@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Task Master</string>
+    <string name="a11y_label">Task Master Force-Stop Helper</string>
+    <string name="a11y_desc">Automatically taps “Force stop” and “OK” on the system App info screen for apps you choose to stop inside Task Master. It does not read or store any content.</string>
+</resources>
