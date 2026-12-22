@@ -1,0 +1,48 @@
+Privacy Policy for Task Master
+
+Effective date: December 21, 2026
+Contact: [pbgamesdev@gmail.com]
+
+Task Master ("the app") is a task manager for Android. This policy explains what information the app uses and what happens to it.
+
+The short version
+
+Task Master does not collect, store on a server, share or sell any personal information. It has no accounts, no ads and no analytics, and it doesn't send any data off your device.
+
+Information the app accesses on your device
+
+The app reads the following information locally, only to show it to you inside the app:
+
+Installed apps: the names, icons, package names and system/user status of the apps on your device, to build the app list.
+App usage events: which apps were used since your phone last started, and when (through Android's Usage Access permission, which you grant in Settings), to show which apps have been launched.
+Memory and storage figures: total and available RAM, and internal storage and SD card space.
+Per-app CPU and memory figures (optional): if you turn on the Shizuku option or grant the ADB permission, the app reads system diagnostic output (dumpsys) to show CPU and RAM per app.
+
+This information is processed in memory on your device and is never transmitted anywhere.
+
+Accessibility service (optional)
+
+If you enable the "Task Master Force-Stop Helper" accessibility service, it is used only to tap "Force stop" and "OK" on Android's App info screen for apps you choose to stop. It does not read, record, store or transmit any other screen content, text you type or personal data. You can turn it off at any time in Settings > Accessibility.
+
+Information stored on your device
+
+The app stores one setting locally (whether the Shizuku option is switched on). It contains no personal information. Android's device backup may include this setting if you have backup turned on.
+
+Permissions
+Query all packages: to list all installed apps, including system apps.
+Usage access: to see which apps were launched since boot.
+Kill background processes: for the Quick kill feature.
+Accessibility (optional): for automated Force stop, as described above.
+DUMP and Shizuku (optional): to read CPU and memory figures from the system.
+Third parties
+
+The app contains no advertising, analytics or tracking software. If you use the optional Shizuku feature, Shizuku is a separate app with its own privacy practices. Task Master only uses it to run local system commands on your device.
+
+Children
+
+The app isn't directed at children under 13 and doesn't knowingly collect information from anyone.
+
+Your choices
+
+You can revoke Usage Access or turn off the accessibility service at any time in Android Settings, or uninstall the app. Uninstalling removes the one stored setting.
+
